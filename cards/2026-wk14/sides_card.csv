@@ -1,0 +1,34 @@
+week,kickoff,home,away,neutral,pred,spread_open,mkt_margin,edge,side_play,proj_total,total_open,tot_edge,tot_side,tot_play,tot_status,posted,posted_basis
+14,2026-12-06,UTSA,North Texas,FALSE,-1.6,-6.5,6.5,-8.1,North Texas,NA,NA,NA,NA,NA,NA,North Texas +6.5,validated
+14,2026-12-06,Indiana,UCLA,TRUE,7.5,-14,14,-6.5,UCLA,NA,NA,NA,NA,NA,NA,NA,NA
+14,2026-12-04,Liberty,Jacksonville State,FALSE,16.6,-13.5,13.5,3.1,NA,NA,NA,NA,NA,NA,NA,NA,NA
+14,2026-12-05,New Mexico,North Dakota State,FALSE,9.8,-7,7,2.8,NA,NA,NA,NA,NA,NA,NA,NA,NA
+14,2026-12-05,Miami,Wake Forest,TRUE,0.3,-3,3,-2.7,NA,NA,NA,NA,NA,NA,NA,NA,NA
+14,2026-12-05,Georgia Southern,Louisiana Tech,FALSE,5.3,-3,3,2.3,NA,NA,NA,NA,NA,NA,NA,NA,NA
+14,2026-12-05,Buffalo,Toledo,TRUE,-9.2,7.5,-7.5,-1.7,NA,NA,NA,NA,NA,NA,NA,NA,NA
+14,2026-12-05,Georgia,Texas,TRUE,10.1,-8.5,8.5,1.6,NA,NA,NA,NA,NA,NA,NA,NA,NA
+14,2026-12-05,Utah,Texas Tech,TRUE,3.6,-2.5,2.5,1.1,NA,NA,NA,NA,NA,NA,NA,NA,NA
+14,2026-12-05,Boise State,San Diego State,FALSE,17.5,-17.5,17.5,0,NA,NA,NA,NA,NA,NA,NA,NA,NA
+14,2026-12-05,SUNY Cortland,Merchant Marine,FALSE,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+14,2026-12-05,Baldwin Wallace,Utica,FALSE,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+14,2026-12-05,Endicott,Springfield,FALSE,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+14,2026-12-05,Youngstown State,Tennessee Tech,FALSE,NA,-11.5,11.5,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+14,2026-12-05,Mercer,North Dakota,FALSE,NA,7,-7,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+14,2026-12-05,Southeastern Oklahoma State,Central Missouri,TRUE,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+14,2026-12-05,Wisconsin Platteville,Hardin Simmons,FALSE,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+14,2026-12-05,Slippery Rock,Kutztown,FALSE,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+14,2026-12-05,Wisconsin Whitewater,Mary Hardin Baylor,FALSE,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+14,2026-12-05,Wheaton (IL),Christopher Newport,FALSE,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+14,2026-12-05,Saint John's (MN),DePauw,FALSE,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+14,2026-12-05,UNC Pembroke,Carson Newman,FALSE,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+14,2026-12-05,Ferris State,Michigan Tech,FALSE,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+14,2026-12-05,Stephen F. Austin,Lehigh,FALSE,NA,-16.5,16.5,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+14,2026-12-05,Lamar,Austin Peay,FALSE,NA,1.5,-1.5,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+14,2026-12-05,Prairie View A&M,Alabama A&M,FALSE,NA,-1.5,1.5,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+14,2026-12-05,Northeastern State,Chadron State,FALSE,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+14,2026-12-05,Montana State,Harvard,FALSE,NA,-18.5,18.5,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+14,2026-12-05,South Dakota State,Weber State,FALSE,NA,-20.5,20.5,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+14,2026-12-05,CSU Pueblo,Harding,FALSE,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+14,2026-12-05,Linfield,Wartburg,FALSE,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+14,2026-12-05,Tarleton State,Montana,FALSE,NA,-7,7,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+14,2026-12-06,South Dakota,Northern Arizona,FALSE,NA,-8.5,8.5,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
