@@ -1,0 +1,44 @@
+week,kickoff,home,away,neutral,pred,spread_open,mkt_margin,edge,side_play,proj_total,total_open,tot_edge,tot_side,tot_play,tot_status,posted,posted_basis
+1,2026-12-29,South Carolina,East Carolina,TRUE,23.8,-11.5,11.5,12.3,NA,NA,NA,NA,NA,NA,NA,South Carolina -11.5,"early-season (top-2 by edge, outside wk5+ window)"
+1,2026-12-24,Oregon State,Stanford,TRUE,13,-2.5,2.5,10.5,NA,NA,NA,NA,NA,NA,NA,Oregon State -2.5,"early-season (top-2 by edge, outside wk5+ window)"
+1,2026-12-26,North Carolina,Illinois,TRUE,-3,-6,6,-9,NA,NA,NA,NA,NA,NA,NA,NA,NA
+1,2027-01-02,Louisiana Tech,Memphis,TRUE,-6.4,-2.5,2.5,-8.9,NA,NA,NA,NA,NA,NA,NA,NA,NA
+1,2027-01-03,LSU,Iowa State,TRUE,14.9,-6.5,6.5,8.4,NA,NA,NA,NA,NA,NA,NA,NA,NA
+1,2026-12-18,Alabama,Cincinnati,TRUE,21.7,-13.5,13.5,8.2,NA,NA,NA,NA,NA,NA,NA,NA,NA
+1,2026-12-31,Ole Miss,USC,TRUE,8.8,-1.5,1.5,7.3,NA,NA,NA,NA,NA,NA,NA,NA,NA
+1,2026-12-27,UCF,Minnesota,TRUE,-3.6,-3.5,3.5,-7.1,NA,NA,NA,NA,NA,NA,NA,NA,NA
+1,2026-12-17,Fresno State,South Alabama,TRUE,12.5,-5.5,5.5,7,NA,NA,NA,NA,NA,NA,NA,NA,NA
+1,2026-12-26,Northwestern,Virginia,TRUE,7.4,-1.5,1.5,5.9,NA,NA,NA,NA,NA,NA,NA,NA,NA
+1,2026-12-30,Auburn,Louisville,TRUE,1.4,-7,7,-5.6,NA,NA,NA,NA,NA,NA,NA,NA,NA
+1,2027-01-02,North Dakota State,Ohio,TRUE,5,-10.5,10.5,-5.5,NA,NA,NA,NA,NA,NA,NA,NA,NA
+1,2026-12-31,Nebraska,Florida,TRUE,2,3,-3,5,NA,NA,NA,NA,NA,NA,NA,NA,NA
+1,2026-12-30,Kentucky,Penn State,TRUE,-1.8,-3,3,-4.8,NA,NA,NA,NA,NA,NA,NA,NA,NA
+1,2026-12-19,Tennessee,Iowa,FALSE,8.5,-4,4,4.5,NA,NA,NA,NA,NA,NA,NA,NA,NA
+1,2026-12-23,Air Force,UTSA,TRUE,3.3,-7.5,7.5,-4.2,NA,NA,NA,NA,NA,NA,NA,NA,NA
+1,2026-12-23,Washington,Arizona State,TRUE,8.5,-4.5,4.5,4,NA,NA,NA,NA,NA,NA,NA,NA,NA
+1,2026-12-19,Texas,Boise State,FALSE,16.6,-20.5,20.5,-3.9,NA,NA,NA,NA,NA,NA,NA,NA,NA
+1,2026-12-30,Oregon,Houston,TRUE,7.9,-4,4,3.9,NA,NA,NA,NA,NA,NA,NA,NA,NA
+1,2026-12-21,Texas State,Western Michigan,TRUE,8.7,-12.5,12.5,-3.8,NA,NA,NA,NA,NA,NA,NA,NA,NA
+1,2026-12-29,Clemson,Oklahoma State,TRUE,-6.3,2.5,-2.5,-3.8,NA,NA,NA,NA,NA,NA,NA,NA,NA
+1,2026-12-28,Virginia Tech,Army,TRUE,0.8,-3.5,3.5,-2.7,NA,NA,NA,NA,NA,NA,NA,NA,NA
+1,2026-12-15,Tulsa,Kennesaw State,TRUE,9.5,-7,7,2.5,NA,NA,NA,NA,NA,NA,NA,NA,NA
+1,2026-12-23,Jacksonville State,Louisiana,TRUE,-0.8,-1.5,1.5,-2.3,NA,NA,NA,NA,NA,NA,NA,NA,NA
+1,2026-12-22,Miami (OH),Delaware,TRUE,-0.8,3,-3,2.2,NA,NA,NA,NA,NA,NA,NA,NA,NA
+1,2026-12-31,UCLA,SMU,TRUE,6.6,-4.5,4.5,2.1,NA,NA,NA,NA,NA,NA,NA,NA,NA
+1,2026-12-19,BYU,Indiana,FALSE,-0.2,-1.5,1.5,-1.7,NA,NA,NA,NA,NA,NA,NA,NA,NA
+1,2027-01-02,Wisconsin,Oklahoma,TRUE,-2.3,4,-4,1.7,NA,NA,NA,NA,NA,NA,NA,NA,NA
+1,2026-12-24,Tulane,Wyoming,TRUE,-1,2.5,-2.5,1.5,NA,NA,NA,NA,NA,NA,NA,NA,NA
+1,2026-12-26,Pittsburgh,James Madison,TRUE,-4.2,3,-3,-1.2,NA,NA,NA,NA,NA,NA,NA,NA,NA
+1,2026-12-18,Florida Atlantic,UConn,FALSE,-1.9,3,-3,1.1,NA,NA,NA,NA,NA,NA,NA,NA,NA
+1,2026-12-24,New Mexico,Liberty,TRUE,-2,3,-3,1,NA,NA,NA,NA,NA,NA,NA,NA,NA
+1,2026-12-25,UNLV,San Diego State,TRUE,0.9,-1.5,1.5,-0.6,NA,NA,NA,NA,NA,NA,NA,NA,NA
+1,2026-12-22,Georgia Southern,Toledo,TRUE,7,-7.5,7.5,-0.5,NA,NA,NA,NA,NA,NA,NA,NA,NA
+1,2027-01-01,Missouri,Baylor,TRUE,2,-1.5,1.5,0.5,NA,NA,NA,NA,NA,NA,NA,NA,NA
+1,2026-12-20,Miami,Texas Tech,FALSE,7.4,-7,7,0.4,NA,NA,NA,NA,NA,NA,NA,NA,NA
+1,2026-12-26,Central Michigan,Marshall,TRUE,-2.3,2.5,-2.5,0.2,NA,NA,NA,NA,NA,NA,NA,NA,NA
+1,2026-12-28,Arizona,Duke,TRUE,5.3,-5.5,5.5,-0.2,NA,NA,NA,NA,NA,NA,NA,NA,NA
+1,2026-12-16,North Texas,Buffalo,TRUE,11.4,-11.5,11.5,-0.1,NA,NA,NA,NA,NA,NA,NA,NA,NA
+1,2026-12-21,Middle Tennessee,App State,TRUE,-3,3,-3,0,NA,NA,NA,NA,NA,NA,NA,NA,NA
+1,2026-08-29,Missouri S&T,Westgate Christian University,FALSE,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+1,2026-09-05,Centenary (LA),Westgate Christian University,FALSE,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+1,2026-12-12,South Carolina State,Prairie View A&M,TRUE,NA,-10,10,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
